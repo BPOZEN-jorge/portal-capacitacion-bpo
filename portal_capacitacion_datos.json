@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 370,
+            "nombre": "Mauricio",
+            "canal": "ATC",
+            "fecha_hora": "2026-11-30 09:30:06"
+        },
+        {
             "id": 369,
             "nombre": "Paula Andrea Vanegas Serna",
             "canal": "ATC",
