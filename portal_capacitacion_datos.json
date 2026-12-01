@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 383,
+            "nombre": "Diego Aguirre",
+            "canal": "Cobros",
+            "fecha_hora": "2026-12-01 10:38:14"
+        },
+        {
             "id": 382,
             "nombre": "Katerine Arango",
             "canal": "Cobros",
