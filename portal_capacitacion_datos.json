@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 372,
+            "nombre": "Sebastian Pabon Alarcon",
+            "canal": "Administrativos",
+            "fecha_hora": "2026-12-01 04:31:33"
+        },
+        {
             "id": 371,
             "nombre": "Sebastian Pabon Alarcon",
             "canal": "Administrativos",
