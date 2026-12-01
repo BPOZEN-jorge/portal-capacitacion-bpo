@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 384,
+            "nombre": "miguel.zuniga@bpozen.co",
+            "canal": "Cobros",
+            "fecha_hora": "2026-12-01 11:54:39"
+        },
+        {
             "id": 383,
             "nombre": "Diego Aguirre",
             "canal": "Cobros",
