@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 381,
+            "nombre": "Mariana Zuluaga",
+            "canal": "ATC",
+            "fecha_hora": "2026-12-01 08:43:21"
+        },
+        {
             "id": 380,
             "nombre": "Mariana Zuluaga",
             "canal": "ATC",
