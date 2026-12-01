@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 373,
+            "nombre": "Stefany vanegas arbelaez",
+            "canal": "Ventas",
+            "fecha_hora": "2026-12-01 05:18:20"
+        },
+        {
             "id": 372,
             "nombre": "Sebastian Pabon Alarcon",
             "canal": "Administrativos",
