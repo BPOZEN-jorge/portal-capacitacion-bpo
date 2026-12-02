@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 426,
+            "nombre": "Erika buritica",
+            "canal": "ATC",
+            "fecha_hora": "2026-12-02 12:19:26"
+        },
+        {
             "id": 425,
             "nombre": "Erika buritica",
             "canal": "ATC",
