@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 410,
+            "nombre": "Manuela Villegas",
+            "canal": "Cobros",
+            "fecha_hora": "2026-12-02 09:49:57"
+        },
+        {
             "id": 409,
             "nombre": "Glendys Sayago Sayago",
             "canal": "ATC",
