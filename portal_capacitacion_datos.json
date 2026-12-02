@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 394,
+            "nombre": "Miguel Ángel Zuñiga Mosquera",
+            "canal": "Cobros",
+            "fecha_hora": "2026-12-02 06:33:58"
+        },
+        {
             "id": 393,
             "nombre": "Janis Henao",
             "canal": "ATC",
