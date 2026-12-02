@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 395,
+            "nombre": "Estiven Hernández Cortés",
+            "canal": "ATC",
+            "fecha_hora": "2026-12-02 06:34:24"
+        },
+        {
             "id": 394,
             "nombre": "Miguel Ángel Zuñiga Mosquera",
             "canal": "Cobros",
