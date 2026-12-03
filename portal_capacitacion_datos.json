@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 432,
+            "nombre": "Miguel Ángel Zuñiga Mosquera",
+            "canal": "Cobros",
+            "fecha_hora": "2026-12-03 06:42:57"
+        },
+        {
             "id": 431,
             "nombre": "Glendys Sayago Sayago",
             "canal": "ATC",
