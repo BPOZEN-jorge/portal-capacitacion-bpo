@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 434,
+            "nombre": "Gabriel Hurtado",
+            "canal": "ATC",
+            "fecha_hora": "2026-12-03 08:22:24"
+        },
+        {
             "id": 433,
             "nombre": "Daniel",
             "canal": "ATC",
