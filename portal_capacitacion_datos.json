@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 443,
+            "nombre": "Miguel Ángel Zuñiga Mosquera",
+            "canal": "Cobros",
+            "fecha_hora": "2026-12-04 06:29:08"
+        },
+        {
             "id": 442,
             "nombre": "Sebastian Pabon Alarcon",
             "canal": "Administrativos",
