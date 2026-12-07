@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 471,
+            "nombre": "evelin rios  zuleta",
+            "canal": "ATC",
+            "fecha_hora": "2026-12-07 12:48:04"
+        },
+        {
             "id": 470,
             "nombre": "yesica paola lopez arango",
             "canal": "Ventas",
