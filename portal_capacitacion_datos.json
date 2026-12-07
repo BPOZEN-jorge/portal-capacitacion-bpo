@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 470,
+            "nombre": "yesica paola lopez arango",
+            "canal": "Ventas",
+            "fecha_hora": "2026-12-07 12:15:10"
+        },
+        {
             "id": 469,
             "nombre": "Mariana Marulanda Mesa",
             "canal": "ATC",
