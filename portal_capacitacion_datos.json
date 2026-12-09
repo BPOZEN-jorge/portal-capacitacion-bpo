@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 486,
+            "nombre": "Victor",
+            "canal": "Ventas",
+            "fecha_hora": "2026-12-09 06:50:44"
+        },
+        {
             "id": 485,
             "nombre": "Isadora Alvarez Arias",
             "canal": "ATC",
