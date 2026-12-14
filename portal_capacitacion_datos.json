@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 541,
+            "nombre": "Miguel angel",
+            "canal": "Cobros",
+            "fecha_hora": "2026-12-14 05:52:18"
+        },
+        {
             "id": 540,
             "nombre": "Mariana Marulanda Mesa",
             "canal": "ATC",
