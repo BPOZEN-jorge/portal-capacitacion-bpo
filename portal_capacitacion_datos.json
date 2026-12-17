@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 606,
+            "nombre": "Miguel Ángel Zuñiga Mosquera",
+            "canal": "Cobros",
+            "fecha_hora": "2026-12-17 07:01:48"
+        },
+        {
             "id": 605,
             "nombre": "Natalia Callejas Hincapié",
             "canal": "ATC",
