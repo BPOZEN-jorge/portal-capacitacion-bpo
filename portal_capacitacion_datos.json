@@ -1,16 +1,10 @@
 {
     "ingresos": [
         {
-            "id": 595,
-            "nombre": "Estiven Hernández Cortés",
-            "canal": "ATC",
-            "fecha_hora": "2026-12-17 04:08:00"
-        },
-        {
             "id": 594,
             "nombre": "Estiven Hernández Cortés",
             "canal": "ATC",
-            "fecha_hora": "2026-12-17 04:07:58"
+            "fecha_hora": "2026-12-17 04:07:59"
         },
         {
             "id": 593,
