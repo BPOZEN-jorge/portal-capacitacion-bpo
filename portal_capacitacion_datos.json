@@ -1,6 +1,12 @@
 {
     "ingresos": [
         {
+            "id": 641,
+            "nombre": "Diego Aguirre",
+            "canal": "Cobros",
+            "fecha_hora": "2026-12-28 05:23:33"
+        },
+        {
             "id": 640,
             "nombre": "Yurley Palacios Córdoba",
             "canal": "ATC",
